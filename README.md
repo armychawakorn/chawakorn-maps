@@ -1,49 +1,25 @@
-Chawakorn Maps
+# Chawakorn Maps
 
-Minimal, modern React Native (Expo) map app to locate and save places with a clean dark UI and accessible typography.
+แอปแผนที่ ทำด้วย React Native (Expo) เอาไว้หาตำแหน่งปัจจุบันแล้วบันทึกเป็นรายการสั้นๆ โทนมินิมอล สีเข้ม อ่านง่าย ใช้งานไม่ซับซ้อน
 
-## Features
-- Locate current position
-- Save current location with name and description
-- View saved places and tap to center map
-- Minimal dark theme with clear hierarchy
-- Fast locate and save actions
-- Persistent saved places using AsyncStorage
-- Responsive layout with safe areas
+## ฟีเจอร์แบบย่อ
+- กดหาตำแหน่งปัจจุบันได้
+- บันทึกชื่อ/คำอธิบายของจุดนั้นไว้ดูภายหลัง
+- แตะรายการเพื่อเลื่อนไปยังตำแหน่งบนแผนที่
 
-## Getting Started
-
-Install dependencies and run with Expo:
-
+## วิธีรันโปรเจกต์
 ```bash
 npm install
 npm run start
 ```
-
-Quick launch on device:
-
+ถ้าจะเปิดบนเครื่อง:
 ```bash
 npm run android
-# or
-npm run ios
 ```
 
-Web map is disabled; use Android/iOS for full functionality.
+ปล: เวอร์ชันเว็บปิดการใช้งานแผนที่ไว้ ถ้าจะทดสอบไปทดสอบบน Android/iOS เท่านั้น!!
 
-## Design
-- Typography: Inter (Regular, SemiBold, Bold)
-- Colors: Deep gray surfaces, vibrant primary, high-contrast text
-- Components: Reusable `Button`, `Header`, `Section` with consistent spacing and radius
-
-Features
-- Locate current position
-- Save current location with name and description
-- View saved places and tap to center map
-
-Run
-```
-npm start
-```
-
-Web
-- แผนที่บนเว็บถูกปิดการใช้งานในโปรเจ็กต์นี้ (โฟกัส native Android/iOS)
+## ดีไซน์
+- ฟอนต์ Inter น้ำหนักอ่านสบายตา
+- ธีมเข้ม เรียบ ดูสะอาด คอนทราสต์ชัด
+- ปุ่มกับโมดัลเน้นใช้งานง่าย ไม่รก
